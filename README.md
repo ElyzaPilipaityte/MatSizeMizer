@@ -4,7 +4,7 @@ Code and data for the manuscript:
 
 > **Declining maturity sizes restructure fish community and reduce fisheries yields in a multispecies size-spectrum model**
 >
-> by Elyza Pilipaityte, Eglė Jakubavičiūtė, Asta Audzijonytė
+> by Elyza Pilipaityte, Eglė Jakubavičiūtė, Asta Audzijonyte
 
 **Status:** submitted to *Ecosphere*.
 
@@ -116,7 +116,7 @@ Figures are not saved automatically. Uncomment the relevant `ggsave()` line to e
 
 If you use this code or data, please cite:
 
-> Pilipaityte, E., Jakubavičiūtė, E., & Audzijonytė, A. Declining maturity sizes restructure fish community and reduce fisheries yields in a multispecies size-spectrum model. Manuscript submitted to *Ecosphere*.
+> Pilipaityte, E., Jakubavičiūtė, E., & Audzijonyte, A. Declining maturity sizes restructure fish community and reduce fisheries yields in a multispecies size-spectrum model. Manuscript submitted to *Ecosphere*.
 
 ## Funding
 
