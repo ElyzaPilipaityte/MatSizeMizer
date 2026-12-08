@@ -50,7 +50,7 @@ each compared with a no-change baseline. The main scenarios run for 50 years, bo
 
 ### Calibrated models
 
-| File | Label in code | Resource level (kappa) | External mortality coefficient | Size exponent |
+| File | Label in code | Resource level (kappa) | External mortality coefficient | External mortality exponent |
 |---|---|---|---|---|
 | `M4_kappa7_lambda2.05extMort01_0.25.rds` | M4 | 7 | 0.1 | -1/4 |
 | `M5_kappa7_lambda2.05extMort01_0.333.rds` | M5 | 7 | 0.1 | -1/3 |
@@ -121,10 +121,6 @@ If you use this code or data, please cite:
 ## Funding
 
 This study was supported by a PhD scholarship from the State Scientific Research Institute Nature Research Centre.
-
-## Acknowledgements
-
-We would like to thank Max Lindmark (Swedish University of Agricultural Sciences) for carefully reading the manuscript and providing valuable comments and suggestions. We also thank Gustav Delius (University of York) for valuable consultations on mizer models during the initial stage of the analysis.
 
 ## License
 
